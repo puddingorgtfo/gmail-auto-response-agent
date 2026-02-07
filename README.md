@@ -1,6 +1,6 @@
 # Gmail Auto Response Agent
 
-An n8n workflow for automated task processing.
+An n8n workflow for automatating inception of emails, drafting, and threading a response back for review
 
 ## Installation
 
